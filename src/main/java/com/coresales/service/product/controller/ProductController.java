@@ -36,7 +36,7 @@ public class ProductController {
     // POST /api/clientes
     //==========================================
 
-    @PostMapping("/crear")
+    @PostMapping
     public ResponseEntity<Product> crear(@RequestBody Product request) {
         Product response = productosService.crear(request);
         return ResponseEntity
