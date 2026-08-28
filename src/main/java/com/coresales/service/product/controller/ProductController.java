@@ -20,8 +20,8 @@ public class ProductController {
         this.productosService = productoService;
     }
     @GetMapping("/listar")
-    public /*ResponseEntity<*/List<Product>/*>*/ listar() {
-        return /*ResponseEntity.ok(*/productosService.listar()/*)*/;
+    public List<Product> listar() {
+        return productosService.listar();
     }
 
     //==========================================
